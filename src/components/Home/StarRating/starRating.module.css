@@ -1,0 +1,13 @@
+.starRating {
+  color: #F4CE14;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 1rem;
+}
+
+.starRating img {
+  height: 1em;
+  width: auto;
+  vertical-align: middle;
+}

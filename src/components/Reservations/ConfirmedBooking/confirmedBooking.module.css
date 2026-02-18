@@ -1,0 +1,40 @@
+.confirmationContainer {
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+}
+
+.confirmationContainer .confirmationSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: #EDEFEE;
+  border-radius: 16px;
+  max-width: 480px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.confirmationSection h1 {
+  color: #495E57;
+  text-align: center;
+  margin: 0;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.confirmationSection svg {
+  width: 100px;
+  height: 100px;
+  color: #495E57;
+  flex-shrink: 0;
+}
+
+.confirmationSection p {
+  text-align: center;
+  margin: 0;
+  color: #495E57;
+  line-height: 1.5;
+}

@@ -1,0 +1,6 @@
+/* Layout principal — estilos mínimos; componentes usam CSS modules */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

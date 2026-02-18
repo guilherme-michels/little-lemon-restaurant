@@ -1,0 +1,41 @@
+:root {
+  /* Paleta principal */
+  --color-primary: #495E57;
+  --color-primary-light: #5a6f67;
+  --color-accent: #F4CE14;
+  --color-accent-hover: #EE9972;
+  --color-cream: #FBDABB;
+  --color-surface: #EDEFEE;
+  --color-surface-alt: #FFF;
+  --color-text: #333;
+  --color-text-muted: #495E57;
+  --color-on-primary: #FFF;
+
+  /* Tipografia */
+  --font-display: 'Markazi Text', Georgia, serif;
+  --font-body: 'Karla', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Espaçamento e raios */
+  --radius: 16px;
+  --radius-sm: 8px;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--color-text);
+}
+
+code {
+  font-family: 'SF Mono', Monaco, Consolas, monospace;
+}

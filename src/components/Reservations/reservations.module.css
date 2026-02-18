@@ -1,0 +1,23 @@
+.reservationContainer {
+  background-color: #495E57;
+  padding: 3rem 1.5rem;
+  min-height: 60vh;
+}
+
+.reservationContainer h1 {
+  text-align: center;
+  margin: 0 0 2rem;
+}
+
+.reservationContainer > section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.reservationContainer > section > section {
+  width: 100%;
+  min-width: 300px;
+  max-width: 501px;
+}

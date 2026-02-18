@@ -1,0 +1,139 @@
+.navContainer {
+  background-color: #FFF;
+  padding: 0.75rem 1.5rem;
+  position: relative;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.navSection {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  gap: clamp(1rem, 3vw, 4rem);
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navLinks {
+  display: none;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  gap: 0;
+  background: linear-gradient(180deg, #F4CE14 0%, #e6c012 100%);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  position: absolute;
+  right: 1rem;
+  top: 100%;
+  min-width: 200px;
+  border-radius: 12px;
+  overflow: hidden;
+  z-index: 1000;
+  margin-top: 0.5rem;
+}
+
+.navLinksOpen {
+  display: flex;
+}
+
+.navLinks li {
+  width: 100%;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.navLinks li:hover {
+  background-color: #495E57;
+}
+
+.navLinks li a {
+  display: block;
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  padding: 1rem 1.25rem;
+  white-space: nowrap;
+}
+
+.navContainer figure {
+  width: clamp(120px, 20vw, 200px);
+  margin: 0;
+}
+
+.navContainer figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hamburger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  z-index: 10;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.hamburger:hover {
+  background-color: #EDEFEE;
+}
+
+.hamburger:focus-visible {
+  outline: 2px solid #495E57;
+  outline-offset: 2px;
+}
+
+@media (max-width: 1024px) {
+  .navLinks li a:visited {
+    color: #495E57;
+  }
+
+  .navLinks li:hover a:visited {
+    color: #FFF;
+  }
+}
+
+@media (min-width: 1025px) {
+  .hamburger {
+    display: none;
+  }
+
+  .navContainer {
+    padding: 1rem 17%;
+  }
+
+  .navSection {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .navLinks {
+    background: transparent;
+    box-shadow: none;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    right: auto;
+    top: auto;
+    min-width: auto;
+    margin: 0;
+    gap: clamp(0.5rem, 2vw, 2rem);
+  }
+
+  .navLinks li:hover {
+    background-color: transparent;
+  }
+
+  .navLinks li a {
+    padding: 0.5rem 0;
+  }
+}

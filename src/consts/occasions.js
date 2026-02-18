@@ -1,0 +1,1 @@
+export const OCCASIONS = ['Anniversary', 'Birthday', 'Business', 'Casual'];
